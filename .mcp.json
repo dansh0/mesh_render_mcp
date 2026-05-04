@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mesh-render": {
+      "command": "uv",
+      "args": ["run", "mcp_server.py"],
+      "cwd": "/home/dan/Documents/projects/mesh_render",
+      "env": {
+        "PYOPENGL_PLATFORM": "egl"
+      }
+    }
+  }
+}
